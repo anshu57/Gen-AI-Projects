@@ -1,0 +1,25 @@
+End-to-End News Scraping & RAG-Webapp Application:
+1) Implemented a news data pipeline to scrape information from multiple news websites, followed by data cleaning, transformation, and storage (vector index) for downstream use using Craw4AI.
+2) Developed an end-to-end RAG based web application integrated with OpenAI, enabling users to ask questions and receive answers grounded in the latest news content.
+3) Built query classification rules to detect user intent and apply dynamic filters on the news database, ensuring accurate and context-specific responses.
+4) Engineered prompt optimization techniques to improve the quality & reliability of generated answers.
+
+Phase 1: Index Forecasting Model Development
+1) Developed an index forecasting model with an accuracy of over 95%.
+2) Combined machine learning and Generative AI to simulate human behavior, significantly enhancing forecasting accuracy.
+3) Developed RAG pipelines for model training using Azure ML and Azure AI Search.
+4) Engineered prompts and built an OpenAI-driven pipeline to generate multi-category, binary-format question answers, which were used as features for the model.
+
+Phase 2: Dynamic Pricing Model Development
+1) Created a dynamic pricing model utilizing ML models, incorporating historical pricing, demand data, and competitor analysis to optimize pricing strategies achieving accuracy of <95%
+2) Developed a weight-based ensemble ML model, to achieve superior accuracy.
+3) Automated and integrated all pipelines with a web application UI
+
+Phase 3: Customer Segmentation Model | Clustering & Feature Engineering
+1) Built clustering model to segment customers into meaningful groups.
+2) Feature Engineering:
+2.1) Customer tenure with the client.
+2.2) Frequency of purchases
+2.3) Total transaction value
+3) Identified potential, elite & inactive customers, enabling the client to focus on retention and growth strategies.
+4) Designed a weighted system (% based) to quantify customer value & rank customers effectively.
